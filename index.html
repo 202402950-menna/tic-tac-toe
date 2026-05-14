@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-grid"></div>
+
+  <div class="container">
+
+    <header>
+      <div class="title-block">
+        <span class="title-sub">SMART</span>
+        <h1 class="title-main">TIC TAC TOE</h1>
+      </div>
+      <div class="scanline-bar"></div>
+    </header>
+
+    <div class="score-panel">
+      <div class="score-card" id="score-x">
+        <span class="score-label">YOU <span class="symbol x-sym">X</span></span>
+        <span class="score-value" id="score-player">0</span>
+      </div>
+      <div class="score-card draw-card">
+        <span class="score-label">DRAWS</span>
+        <span class="score-value" id="score-draw">0</span>
+      </div>
+      <div class="score-card" id="score-o">
+        <span class="score-label">CPU <span class="symbol o-sym">O</span></span>
+        <span class="score-value" id="score-cpu">0</span>
+      </div>
+    </div>
+
+    <div class="status-bar">
+      <div class="status-indicator" id="status-dot"></div>
+      <p class="status-text" id="status-text">YOUR TURN — MAKE A MOVE</p>
+    </div>
+
+    <div class="board-wrapper">
+      <div class="board" id="board">
+        <div class="cell" data-index="0"></div>
+        <div class="cell" data-index="1"></div>
+        <div class="cell" data-index="2"></div>
+        <div class="cell" data-index="3"></div>
+        <div class="cell" data-index="4"></div>
+        <div class="cell" data-index="5"></div>
+        <div class="cell" data-index="6"></div>
+        <div class="cell" data-index="7"></div>
+        <div class="cell" data-index="8"></div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="btn-restart" id="restart-btn">
+        <span class="btn-icon">↺</span> NEW GAME
+      </button>
+    </div>
+
+    <footer>
+      <p>AI LOGIC: WIN → BLOCK → RANDOM</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
